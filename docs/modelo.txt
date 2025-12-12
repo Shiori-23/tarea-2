@@ -1,0 +1,8 @@
+Proyecto: Sistema de reservas para hospital
+
+Modelo elegido: Espiral
+
+Justificación:
+- Iterativo: permite incorporar feedback de pacientes y médicos en cada ciclo.
+- Gestión de riesgos: evita doble reserva, controla permisos y privacidad de datos.
+- Evolución: el alcance crecerá (recordatorios, reportes, integraciones), por lo que conviene iterar.
